@@ -1,0 +1,197 @@
+/* AddItem.css */
+
+.additem-page {
+  min-height: 100vh;
+  background-image: url(/back.avif);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.container {
+  background-color: #fff;
+  max-width: 1100px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  padding: 30px 40px;
+  box-sizing: border-box;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2c3e50;
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+.flex {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* Panels */
+.panel {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 25px 30px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.05);
+  flex: 1 1 400px;
+  max-width: 600px;
+}
+
+/* Form styles */
+form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #34495e;
+  margin-top: 18px;
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1.8px solid #bdc3c7;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+  font-family: inherit;
+  resize: vertical;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #2980b9;
+  box-shadow: 0 0 5px #2980b9aa;
+}
+
+/* Buttons */
+.form-buttons {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn-submit,
+.btn-clear {
+  flex: 1;
+  padding: 12px 0;
+  font-weight: 600;
+  font-size: 1.05rem;
+  cursor: pointer;
+  border-radius: 6px;
+  border: none;
+  transition: background-color 0.25s ease;
+  color: #fff;
+  user-select: none;
+  min-width: 120px;
+}
+
+.btn-submit {
+  background-color: #27ae60;
+}
+
+.btn-submit:hover:not(:disabled) {
+  background-color: #219150;
+}
+
+.btn-submit:disabled {
+  background-color: #7ed6df;
+  cursor: not-allowed;
+}
+
+.btn-clear {
+  background-color: #c0392b;
+}
+
+.btn-clear:hover {
+  background-color: #962d22;
+}
+
+/* Table styles */
+.table-panel table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  font-size: 0.95rem;
+  color: #2c3e50;
+}
+
+.table-panel thead tr {
+  background-color: #2980b9;
+  color: #fff;
+  text-align: left;
+  font-weight: 600;
+}
+
+.table-panel th,
+.table-panel td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.table-panel tbody tr:hover {
+  background-color: #ecf0f1;
+}
+
+.btn-edit,
+.btn-delete {
+  padding: 6px 14px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  user-select: none;
+  margin-right: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-edit {
+  background-color: #2980b9;
+}
+
+.btn-edit:hover {
+  background-color: #1c5980;
+}
+
+.btn-delete {
+  background-color: #c0392b;
+}
+
+.btn-delete:hover {
+  background-color: #962d22;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .flex {
+    flex-direction: column;
+  }
+  
+  .panel {
+    max-width: 100%;
+  }
+}
+/* Center all tables */
+.table-panel table {
+  margin: 0 auto;   /* horizontally center */
+  text-align: center; /* center text inside cells */
+}

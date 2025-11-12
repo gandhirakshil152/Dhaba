@@ -1,0 +1,41 @@
+/* src/pages/AdminChoice.css */
+
+.admin-body {
+  background-image: url('/back.avif');
+  background-size: cover;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background-color: rgba(0, 0, 0, 0.6);
+  display: inline-block;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 15px 30px;
+  font-size: 18px;
+  margin: 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffc107;
+  color: black;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #e0a800;
+}
